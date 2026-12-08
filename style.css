@@ -8,6 +8,7 @@ a:focus-visible { outline:3px solid #cf7824; outline-offset:4px }
 .wrap { width:min(73rem,91%); margin:auto }
 .bar, nav, .links, .sectionhead, footer .wrap { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem 1.4rem }
 header { border-bottom:1px solid var(--line) }
+.ai-note { margin:.6rem auto 0; color:var(--soft); font-size:.75rem; line-height:1.45 }
 .bar { justify-content:space-between; padding:.9rem 0 }
 .brand { color:var(--ink); font-family:Georgia,serif; font-size:1.45rem; font-weight:bold; text-decoration:none }
 nav { font-size:.94rem }
