@@ -9,10 +9,13 @@ a:focus-visible { outline:3px solid #cf7824; outline-offset:4px }
 .bar, nav, .links, .sectionhead, footer .wrap { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem 1.4rem }
 header { border-bottom:1px solid var(--line) }
 .ai-note {
-  margin: .6rem auto 0;
+  margin: .12rem auto 0;
+  max-width: none;
   color: var(--soft);
-  font-size: .5rem; /* ~10.5px (oppure .625rem per 10px) */
-  line-height: 1.35;
+  font-size: .48rem;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow-x: auto;
 }
 .bar { justify-content:space-between; padding:.9rem 0 }
 .brand { color:var(--ink); font-family:Georgia,serif; font-size:1.45rem; font-weight:bold; text-decoration:none }
@@ -20,7 +23,7 @@ nav { font-size:.94rem }
 nav a { color:var(--ink) }
 .skip { position:absolute; left:-100vw; background:white }
 .skip:focus { left:1rem; top:1rem; padding:.5rem; z-index:5 }
-.hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); align-items:center; gap:clamp(2rem,5vw,4rem); padding:3.6rem 0 }
+.hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); align-items:center; gap:clamp(2rem,5vw,4rem); padding:1.75rem 0 3.6rem }
 h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; line-height:1.07; letter-spacing:-.036em; margin:0 }
 h1 { font-size:clamp(3.35rem,6.6vw,6.6rem) }
 h2 { font-size:clamp(2rem,4vw,3.55rem) }
@@ -50,6 +53,6 @@ section { padding:3.3rem 0; border-top:1px solid var(--line) }
 .lab article p { margin:0 0 .6rem }
 .lab h3 { font-size:1.5rem }
 footer .wrap { padding:1.4rem 0; justify-content:space-between; font-size:.93rem }
-@media(max-width:50rem) { .hero {grid-template-columns:1fr; gap:1.5rem} .hero {padding:2.5rem 0} .hero figure {max-width:39rem} .lab article {gap:1.2rem} }
+@media(max-width:50rem) { .hero {grid-template-columns:1fr; gap:1.5rem} .hero {padding:1.25rem 0 2.5rem} .hero figure {max-width:39rem} .lab article {gap:1.2rem} }
 @media(max-width:37rem) { .cards,.lab article {grid-template-columns:1fr} .card {padding:1.2rem} section {padding:2.3rem 0} .thesis {padding:1.15rem} .bar {gap:.6rem} nav {gap:.8rem} .lab article {gap:.6rem} }
 @media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto} }
