@@ -8,4 +8,4 @@ Computer engineering projects in mathematical optimization, parallel computing, 
 - [Master’s projects and technical reports](https://mattiacalzavara.github.io/#projects)
 - [The Conjecture Experiment](https://mattiacalzavara.github.io/#lab)
 
-The homepage illustration traces the reference tour for Ludwig’s a280 drilling instance from [TSPLIB](http://comopt.ifi.uni-heidelberg.de/software/TSPLIB95/).
+The homepage shows an illustrative weekly timetable for the bachelor’s thesis.

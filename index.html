@@ -20,15 +20,17 @@
       <p class="intro">Master’s student in Computer Engineering at the University of Padova, currently on an Erasmus exchange at RWTH Aachen University in Germany.</p>
       <div class="links"><a href="#projects">Explore projects</a><a href="https://github.com/MattiaCalzavara">GitHub</a><a href="https://www.linkedin.com/in/mattia-calzavara/">LinkedIn</a><a href="mailto:mattia.calzavara.2@studenti.unipd.it">Academic email</a></div>
     </div>
-    <figure><img src="assets/a280-route.png" width="1400" height="850" alt="The a280 reference tour winds through rows of drilling points, visiting each point once and returning to its start.">
-      <figcaption><span>TSPLIB a280 · 280 stops · tour length 2,579</span><a href="https://mattiacalzavara.github.io/tsp-solver-benchmarks/">Solver study</a></figcaption>
-    </figure>
+    <section id="thesis" class="thesis" aria-labelledby="thesis-title">
+      <p class="topic">Bachelor’s thesis</p>
+      <h2 id="thesis-title">Academic timetabling</h2>
+      <p>The thesis uses integer optimization in Python with PySCIPOpt to assign course sections to rooms and time slots under lecturer and student-group constraints.</p>
+      <figure>
+        <img src="assets/timetable-example.png" width="1120" height="560" alt="Example weekly timetable with courses assigned to rooms and time slots from Monday to Friday.">
+        <figcaption>Illustrative weekly timetable</figcaption>
+      </figure>
+      <div class="links"><a href="https://github.com/MattiaCalzavara/academic-timetableling">Thesis source code</a></div>
+    </section>
   </div>
-  <section id="thesis" class="thesis">
-    <div><p class="topic">Bachelor’s thesis</p><h2>Academic timetabling</h2></div>
-    <div><p>The thesis models university timetabling as an integer optimization problem in Python with PySCIPOpt, assigning course sections to rooms and time slots while accounting for lecturer and student-group constraints.</p>
-    <div class="links"><a href="https://github.com/MattiaCalzavara/academic-timetableling">Thesis source code</a></div></div>
-  </section>
   <section id="projects"><div class="sectionhead"><h2>Master’s projects</h2></div>
   <div class="cards">
     <article class="card"><p class="topic">Operations research · C and Python</p><h3>Solving the travelling salesman problem</h3><p>A collaboration with Filippo Battisti compared tour quality and runtime across 65 TSPLIB instances. The analysis benchmarked and tuned the methods, then compared their results within a 100-second time budget.</p><div class="links"><a href="https://mattiacalzavara.github.io/tsp-solver-benchmarks/">Results and report</a><a href="https://github.com/MattiaCalzavara/tsp-solver-benchmarks">Source code</a></div></article>
