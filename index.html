@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mattia Calzavara’s computer engineering portfolio. Explore mathematical optimization, scientific computing, experimental data analysis and AI-assisted mathematics.">
+  <title>Mattia Calzavara · Engineering and research projects</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#main" aria-label="Mattia Calzavara, home">MC</a>
+  <nav aria-label="Main navigation"><a href="#thesis">Thesis</a><a href="#projects">Projects</a><a href="#lab">Conjecture Lab</a></nav>
+</div></header>
+<main id="main">
+<div class="wrap">
+  <div class="hero">
+    <div><p class="topic">Computer engineering · University of Padova</p>
+      <h1>Mattia<br>Calzavara</h1>
+      <p class="intro">I build optimization models, benchmark algorithms and analyse experimental data. I also explore mathematical conjectures with AI and formal proof tools.</p>
+      <div class="links"><a href="#projects">Explore my projects</a><a href="https://github.com/MattiaCalzavara">GitHub profile</a></div>
+    </div>
+    <figure><img src="assets/a280-route.png" width="1400" height="850" alt="The a280 reference tour winds through rows of drilling points, visiting each point once and returning to its start.">
+      <figcaption><span>TSPLIB a280 · 280 stops · tour length 2,579</span><a href="https://mattiacalzavara.github.io/tsp-solver-benchmarks/">Solver study</a></figcaption>
+    </figure>
+  </div>
+  <section id="thesis" class="thesis">
+    <div><p class="topic">Bachelor’s thesis</p><h2>Academic timetabling</h2></div>
+    <div><p>How can a university fit its classes into a week when rooms, lecturers and student groups all have competing constraints? My thesis models course sections, rooms and time slots as an integer optimization problem in Python with PySCIPOpt.</p>
+    <div class="links"><a href="https://github.com/MattiaCalzavara/academic-timetableling">Thesis source code</a></div></div>
+  </section>
+  <section id="projects"><div class="sectionhead"><h2>Master’s projects</h2></div>
+  <div class="cards">
+    <article class="card"><p class="topic">Operations research · C and Python</p><h3>Solving the travelling salesman problem</h3><p>Filippo Battisti and I compared tour quality and runtime across 65 TSPLIB instances. My work focused on benchmarking, tuning and analysing what each method achieves within 100 seconds.</p><div class="links"><a href="https://mattiacalzavara.github.io/tsp-solver-benchmarks/">Results and report</a><a href="https://github.com/MattiaCalzavara/tsp-solver-benchmarks">Source code</a></div></article>
+    <article class="card" style="--stripe:#426989"><p class="topic">Parallel computing · MPI and NumPy</p><h3>Distributed bitonic sorting</h3><p>I measured computation and communication separately while sorting 33.6 million integers. Increasing the process count from four to eight raised mean communication time from 74 to 155 milliseconds and barely changed wall time.</p><div class="links"><a href="https://mattiacalzavara.github.io/mpi-bitonic-sort/">Scaling results</a><a href="https://github.com/MattiaCalzavara/mpi-bitonic-sort">Source code</a></div></article>
+    <article class="card" style="--stripe:#b27637"><p class="topic">Inferential statistics · R</p><h3>Air quality and solar yield in Phoenix</h3><p>Riccardo Pesce and I linked air quality, weather and generation records from four photovoltaic sites. Higher fine-particle concentrations were associated with lower daily yield across all four sites.</p><div class="links"><a href="https://mattiacalzavara.github.io/phoenix-solar-air-quality/">Study and figures</a><a href="https://github.com/MattiaCalzavara/phoenix-solar-air-quality">Source code</a></div></article>
+    <article class="card" style="--stripe:#75668d"><p class="topic">Quantum information · Python and SciPy</p><h3>A photonic Bell test</h3><p>I analysed photon coincidences to obtain a CHSH statistic of 2.545 ± 0.019. A separate reconstruction from 16 polarization projections gave 88.7% fidelity to the target two-qubit Bell state.</p><div class="links"><a href="https://mattiacalzavara.github.io/photonic-bell-test/">Experiment and report</a><a href="https://github.com/MattiaCalzavara/photonic-bell-test">Source code</a></div></article>
+  </div></section>
+</div>
+<div class="lab"><section class="wrap" id="lab">
+  <p class="topic">AI-assisted mathematics · Lean 4</p><h2>The Conjecture Lab</h2>
+  <p>I use computation and AI to explore conjectures, then express the mathematical arguments in Lean. Each project includes a manuscript and the formal statements behind it.</p>
+  <article><h3>The Gaetz–Gao conjecture</h3><div><p>A combinatorial argument for strong <i>q</i>-log-concavity in a family of permutation polynomials, with coefficient checks in Python and a Lean formalization.</p><div class="links"><a href="https://mattiacalzavara.github.io/gaetz-gao-conjecture-proof/">Research note</a><a href="https://github.com/MattiaCalzavara/gaetz-gao-conjecture-proof">Proof repository</a></div></div></article>
+  <article><h3>Graffiti.pc 183</h3><div><p>A preprint on the relationship between spanning-tree leaves, induced bipartite subgraphs and distances in a graph’s square. The repository includes the Lean proof and its verification transcript.</p><div class="links"><a href="https://doi.org/10.5281/zenodo.24658843">Preprint</a><a href="https://github.com/MattiaCalzavara/Graffiti.pc-183-proof">Proof repository</a></div></div></article>
+  <article><h3>Graffiti.pc 184 &amp; 185</h3><div><p>A family of counterexamples to two graph inequalities, with exact computational certificates. I independently recovered the construction used by Yuval Dobzinski for 185 and showed that it also refutes 184.</p><div class="links"><a href="https://mattiacalzavara.github.io/Graffiti.pc-184-185-proof/">Research note</a><a href="https://github.com/MattiaCalzavara/Graffiti.pc-184-185-proof">Proof repository</a></div></div></article>
+</section></div>
+</main>
+<footer><div class="wrap"><span>Mattia Calzavara</span><a href="https://github.com/MattiaCalzavara">GitHub profile</a></div></footer>
+</body></html>

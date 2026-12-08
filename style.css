@@ -1,0 +1,46 @@
+* { box-sizing: border-box }
+:root { color-scheme: light; --paper:#f8f8f3; --ink:#142e2f; --soft:#475d5b; --line:#c8d2ca; --accent:#006951; }
+html { scroll-behavior:smooth; scroll-padding-top:1rem }
+body { margin:0; background:var(--paper); color:var(--ink); font:1.04rem/1.6 "Segoe UI", system-ui,sans-serif; }
+a { color:var(--accent); text-underline-offset:.22em; text-decoration-thickness:1px }
+a:hover { text-decoration-thickness:2px }
+a:focus-visible { outline:3px solid #cf7824; outline-offset:4px }
+.wrap { width:min(73rem,91%); margin:auto }
+.bar, nav, .links, .sectionhead, footer .wrap { display:flex; align-items:center; flex-wrap:wrap; gap:.7rem 1.4rem }
+header { border-bottom:1px solid var(--line) }
+.bar { justify-content:space-between; padding:.9rem 0 }
+.brand { color:var(--ink); font-family:Georgia,serif; font-size:1.45rem; font-weight:bold; text-decoration:none }
+nav { font-size:.94rem }
+nav a { color:var(--ink) }
+.skip { position:absolute; left:-100vw; background:white }
+.skip:focus { left:1rem; top:1rem; padding:.5rem; z-index:5 }
+.hero { display:grid; grid-template-columns:1fr 1.12fr; align-items:center; gap:4rem; padding:4.7rem 0 }
+h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; line-height:1.07; letter-spacing:-.036em; margin:0 }
+h1 { font-size:clamp(3.35rem,6.6vw,6.6rem) }
+h2 { font-size:clamp(2rem,4vw,3.55rem) }
+h3 { font-size:1.65rem; line-height:1.17 }
+p { margin:.75rem 0 1rem; max-width:67ch }
+.topic { font:600 .85rem/1.45 ui-monospace,Menlo,monospace; color:var(--accent); letter-spacing:.03em; margin:0 0 .72rem }
+.intro { font-size:1.17rem; max-width:39ch; color:var(--soft) }
+figure { margin:0; background:#153d3b; color:#f4f6e8; border-radius:.6rem; overflow:hidden }
+figure img { width:100%; height:auto; display:block }
+figcaption { display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; gap:.3rem; padding:.7rem 1.3rem; border-top:1px solid #44645e; font-size:.9rem }
+figcaption a { color:#f3cb80 }
+section { padding:3.3rem 0; border-top:1px solid var(--line) }
+.thesis { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); gap:4rem; align-items:start }
+.thesis p:first-child { margin-top:0 }
+.sectionhead { justify-content:space-between; align-items:baseline; margin-bottom:1.5rem }
+.cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem }
+.card { padding:1.55rem 1.7rem 1.35rem; background:#fff; border:1px solid var(--line); border-top:3px solid var(--stripe,var(--accent)); border-radius:.35rem; display:flex; flex-direction:column }
+.card p:not(.topic), .lab p { color:var(--soft) }
+.card .links { margin-top:auto }
+.links a { font-size:.95rem; font-weight:600 }
+.lab { background:#e9efea; border-block:1px solid var(--line) }
+.lab section { border:none }
+.lab article { display:grid; grid-template-columns:1fr 1.3fr; gap:2.5rem; padding:1.4rem 0; border-top:1px solid #bdccc3 }
+.lab article p { margin:0 0 .6rem }
+.lab h3 { font-size:1.5rem }
+footer .wrap { padding:1.4rem 0; justify-content:space-between; font-size:.93rem }
+@media(max-width:50rem) { .hero,.thesis {grid-template-columns:1fr; gap:1.5rem} .hero {padding:2.5rem 0} .hero figure {max-width:39rem} .lab article {gap:1.2rem} }
+@media(max-width:37rem) { .cards,.lab article {grid-template-columns:1fr} .card {padding:1.2rem} section {padding:2.3rem 0} .bar {gap:.6rem} nav {gap:.8rem} .lab article {gap:.6rem} }
+@media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto} }
