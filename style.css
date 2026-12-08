@@ -29,6 +29,7 @@ figcaption a { color:#f3cb80 }
 section { padding:3.3rem 0; border-top:1px solid var(--line) }
 .thesis { min-width:0; padding:1.55rem 1.7rem; background:#fff; border:1px solid var(--line); border-radius:.6rem }
 .thesis h2 { font-size:clamp(1.9rem,3.8vw,3rem) }
+.thesis figure { margin-top:.85rem }
 .thesis > p:not(.topic) { color:var(--soft) }
 .thesis .links { margin-top:.85rem }
 .sectionhead { justify-content:space-between; align-items:baseline; margin-bottom:1.5rem }
